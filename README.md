@@ -42,7 +42,9 @@ Forest Type CoverClassification/
 ├── index.html             # Web interface for predictions
 ├── forest_cover.pkl       # Trained Random Forest model
 ├── Forest_CoverType.ipynb # Model training notebook
-└── README.md              # This file
+└── README.md              
+└──templates
+    ├── index.html
 ```
 
 ## Installation
